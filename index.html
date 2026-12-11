@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="孟凡涵的个人学术主页。北京邮电大学博士二年级，师从马华东老师。">
+  <title>孟凡涵 · 个人学术主页</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #182638;
+      --muted: #46586c;
+      --accent: #174b70;
+      --edge: #d8e1e9;
+      --paper: #fbfcfe;
+      --wash: #edf4fa;
+      --serif: "Noto Serif SC", "Songti SC", STSong, "SimSun", serif;
+      --sans: "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      font: 1rem/1.75 var(--sans);
+      overflow-wrap: break-word;
+    }
+
+    a { color: var(--accent); text-underline-offset: .24em; }
+    a:hover { text-decoration-thickness: .13em; }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
+    section[id] { scroll-margin-top: 1.5rem; }
+    .wrap { width: min(65rem, calc(100% - 3rem)); margin-inline: auto; }
+
+    .skip {
+      position: absolute;
+      z-index: 1;
+      inset: .75rem auto auto .75rem;
+      padding: .35rem .65rem;
+      background: white;
+      transform: translateY(-180%);
+    }
+    .skip:focus { transform: none; }
+
+    .site-header { border-bottom: 1px solid var(--edge); }
+    .site-header .wrap {
+      display: flex;
+      min-height: 4.4rem;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem 2rem;
+    }
+
+    .wordmark {
+      color: var(--ink);
+      font-weight: 700;
+      letter-spacing: .03em;
+      text-decoration: none;
+    }
+    .site-nav { display: flex; flex-wrap: wrap; gap: .45rem 1.65rem; }
+    .site-nav a { color: var(--muted); font-size: .9375rem; text-decoration: none; }
+    .site-nav a:hover { color: var(--accent); text-decoration: underline; }
+
+    .intro {
+      display: grid;
+      grid-template-columns: minmax(0, 1.65fr) minmax(14rem, .85fr);
+      gap: 2rem clamp(2rem, 6vw, 5rem);
+      align-items: end;
+      padding-block: clamp(3.25rem, 8vw, 6.5rem) clamp(3.25rem, 7vw, 5.25rem);
+    }
+    .intro h1 {
+      margin: 0;
+      color: var(--ink);
+      font: 700 clamp(3.65rem, 9vw, 6.4rem)/1.08 var(--serif);
+      letter-spacing: .035em;
+    }
+    .handle {
+      margin: .65rem 0 1.4rem;
+      color: var(--accent);
+      font-size: 1.125rem;
+      font-weight: 600;
+    }
+    .bio { max-width: 34ch; margin: 0; color: var(--muted); font-size: 1.125rem; }
+
+    .affiliation {
+      margin: 0;
+      padding: 1.55rem 1.65rem;
+      border: 1px solid #d6e3ed;
+      border-top: 3px solid var(--accent);
+      background: var(--wash);
+    }
+    .affiliation dt { color: var(--muted); font-size: .9375rem; }
+    .affiliation dd { margin: 0; }
+    .affiliation .university { margin: .2rem 0 1.1rem; font-weight: 700; font-size: 1.3rem; }
+    .affiliation .advisor { margin-top: .15rem; font-weight: 600; }
+
+    .details {
+      display: grid;
+      grid-template-columns: minmax(11rem, .85fr) minmax(0, 2fr);
+      gap: 1.35rem clamp(2rem, 6vw, 5rem);
+      padding-block: 2.45rem 2.9rem;
+      border-top: 1px solid var(--edge);
+    }
+    h2 {
+      margin: 0;
+      font: 700 1.75rem/1.35 var(--serif);
+      letter-spacing: .02em;
+    }
+    h3 { margin: 0; font-size: 1.12rem; line-height: 1.5; }
+    .education { display: grid; gap: 1.25rem; list-style: none; padding: 0; margin: 0; }
+    .education li { border-left: 2px solid var(--edge); padding-left: 1.05rem; }
+    .education li:first-child { border-color: var(--accent); }
+    .education p, .project p { margin: .3rem 0 0; color: var(--muted); }
+    .project a { font-size: 1.14rem; font-weight: 700; }
+    .other-projects { margin: 1.15rem 0 0; font-size: .95rem; }
+
+    footer { border-top: 1px solid var(--edge); background: var(--wash); }
+    footer .wrap {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: .5rem 1.5rem;
+      min-height: 4.7rem;
+      padding-block: .75rem;
+      color: var(--muted);
+      font-size: .9375rem;
+    }
+
+    @media (max-width: 43rem) {
+      .wrap { width: min(100% - 2.25rem, 35rem); }
+      .intro, .details { grid-template-columns: minmax(0, 1fr); }
+      .intro { align-items: start; }
+      .details { padding-block: 1.9rem 2.1rem; }
+      .site-header .wrap { padding-block: .85rem; flex-wrap: wrap; gap: .6rem 1.25rem; }
+      .site-nav { gap: .45rem 1rem; }
+    }
+  </style>
+</head>
+<body id="top">
+  <a class="skip" href="#about">跳转至正文</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="wordmark" href="#top">孟凡涵的学术主页</a>
+      <nav class="site-nav" aria-label="页面导航">
+        <a href="#about">个人介绍</a>
+        <a href="#education">教育经历</a>
+        <a href="#projects">公开项目</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="intro" id="about" aria-labelledby="name">
+      <div>
+        <h1 id="name">孟凡涵</h1>
+        <p class="handle">PowerBearMeng</p>
+        <p class="bio">我目前是北京邮电大学博士二年级研究生，师从马华东老师。此前毕业于中国农业大学计算机科学专业。</p>
+      </div>
+      <dl class="affiliation">
+        <dt>当前所在院校</dt>
+        <dd class="university">北京邮电大学</dd>
+        <dt>博士导师</dt>
+        <dd class="advisor">马华东</dd>
+      </dl>
+    </section>
+
+    <section class="details" id="education" aria-labelledby="education-title">
+      <h2 id="education-title">教育经历</h2>
+      <ol class="education">
+        <li>
+          <h3>北京邮电大学</h3>
+          <p>博士研究生 · 二年级在读</p>
+        </li>
+        <li>
+          <h3>中国农业大学</h3>
+          <p>计算机科学专业 · 已毕业</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="details" id="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">公开项目</h2>
+      <div>
+        <article class="project">
+          <h3><a href="https://github.com/PowerBearMeng/VIoT-NIDS">VIoT-NIDS</a></h3>
+          <p>面向车联网流量的无监督网络入侵检测。仓库包含方法说明、配置和实验代码。</p>
+        </article>
+        <p class="other-projects"><a href="https://github.com/PowerBearMeng?tab=repositories">浏览全部公开仓库</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>孟凡涵</span>
+      <a href="#top">返回顶部</a>
+    </div>
+  </footer>
+</body>
+</html>
